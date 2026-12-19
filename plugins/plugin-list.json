@@ -200,5 +200,33 @@
       "debug.console",
       "storage"
     ]
+  },
+  {
+    "id": "com.tintero.wiktionary",
+    "name": "Wiktionary",
+    "repository": "https://github.com/fnadalrod/Wiktionary---Tintero-plugin",
+    "description": "Definition and synonyms of the selected word, from Wiktionary, in 15 languages. Click a synonym to swap it into the text. The word you look up is sent to Wiktionary.",
+    "author": "Tintero Team",
+    "version": "1.0.0",
+    "type": "sidebar",
+    "tags": [
+      "dictionary",
+      "synonyms",
+      "writing",
+      "language"
+    ],
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "license": "MIT",
+    "minTinteroVersion": "0.10.10",
+    "sha256": "99118b43e54cc0ee1b400cf95e8b9ec2876949e4511b92781efaef6613fdc102",
+    "scopes": [
+      "ui.sidebar",
+      "editor.read",
+      "editor.write",
+      "storage",
+      "app.settings.read",
+      "net.fetch"
+    ]
   }
 ]
