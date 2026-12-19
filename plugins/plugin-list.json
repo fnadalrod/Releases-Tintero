@@ -151,5 +151,54 @@
       "ui.notification",
       "storage"
     ]
+  },
+  {
+    "id": "com.tintero.project-health",
+    "name": "Project Health",
+    "repository": "https://github.com/fnadalrod/Project-Health---Tintero-plugin",
+    "description": "Where your project is saved, whether every chapter still has its text and which ones could not be restored. Includes a debug tab. Read only.",
+    "author": "Tintero Team",
+    "version": "1.1.0",
+    "type": "sidebar",
+    "tags": [
+      "diagnostics",
+      "backup",
+      "debug"
+    ],
+    "publishedAt": "2026-12-19",
+    "updatedAt": "2026-12-19",
+    "license": "MIT",
+    "scopes": [
+      "ui.sidebar",
+      "ui.notification",
+      "ui.dialog",
+      "app.settings.read",
+      "fs.platform",
+      "fs.read",
+      "project.read",
+      "project.read.files",
+      "project.read.fileContent",
+      "project.read.docs",
+      "project.read.docContent",
+      "project.read.characters",
+      "project.read.worldbuilding",
+      "project.read.notes",
+      "project.read.plotgrid",
+      "project.read.cardboards",
+      "project.read.collections",
+      "project.read.tags",
+      "project.read.images",
+      "project.read.analytics",
+      "project.read.snapshots",
+      "project.read.timelines",
+      "project.read.flowmaps",
+      "project.read.sources",
+      "project.read.media",
+      "project.read.templates",
+      "backup.list",
+      "editor.read",
+      "debug.console",
+      "storage"
+    ]
   }
 ]
