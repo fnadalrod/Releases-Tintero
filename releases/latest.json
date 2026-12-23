@@ -14,6 +14,14 @@
     "linux-aarch64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRN09ocnZBRkR2TWk1YzN1OW5yZjVhUml6bzAzZ0d2c0FzcEhnMFlxeVZDQzllME04TDFpKzB4cUFRVHJGSHVEcWcxVkZ5SGVCdy9oUzNKdVF5RFdZSUh3bFBWRjdQcndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU3MTE2CWZpbGU6VGludGVyb18wLjEwLjE0X2FybTY0LmRlYgl2ZXJzaW9uOjAuMTAuMTQKNW5zaVlEc0dMU1o5N1VmZi9vb3dmek1ZV211cXMvSXEwajZEWkRTMDVacTFUMGppdjhGdFNFdElBeXlmZDh2ay8rOWxGUmJvM2pGWnVKa1o5N3QrQmc9PQo=",
       "url": "https://github.com/fnadalrod/Releases-Tintero/releases/download/0.10.14/Tintero-arm64.deb"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRN09ocnZBRkR2TWt6SDR1NkhWeUd6VXhEMEpBREE1RFhrdGl1OHlkbGt3MU91NzJ0K3dtYnVVK01Yd01zNm04eWVWNGQvb0hDKzZuemZDMWo0eU1FT2ZHWnNnT011bUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYxODU2CWZpbGU6VGludGVyby5hcHAudGFyLmd6CmRsOXF0WFloSjVHQXdYMHZrZmoyNW9ORnNKMER5UUt6cVpCbTVFZEx4UksyQllVZHh3Q1JXUzJwdjlIRldwNEw0dmZRWE1CMlByY1FLTFVqeVFsMUJnPT0K",
+      "url": "https://github.com/fnadalrod/Releases-Tintero/releases/download/0.10.14/Tintero.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRN09ocnZBRkR2TWt6SDR1NkhWeUd6VXhEMEpBREE1RFhrdGl1OHlkbGt3MU91NzJ0K3dtYnVVK01Yd01zNm04eWVWNGQvb0hDKzZuemZDMWo0eU1FT2ZHWnNnT011bUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYxODU2CWZpbGU6VGludGVyby5hcHAudGFyLmd6CmRsOXF0WFloSjVHQXdYMHZrZmoyNW9ORnNKMER5UUt6cVpCbTVFZEx4UksyQllVZHh3Q1JXUzJwdjlIRldwNEw0dmZRWE1CMlByY1FLTFVqeVFsMUJnPT0K",
+      "url": "https://github.com/fnadalrod/Releases-Tintero/releases/download/0.10.14/Tintero.app.tar.gz"
     }
   },
   "release_notes": {
