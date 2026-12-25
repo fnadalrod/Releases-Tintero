@@ -20,6 +20,18 @@
       "ref": "1.0.0",
       "hash": "1da2af7a076e0a2e73aec910dfe48d81348c15208aabdc809b319bdb308d797f",
       "version": "1.0.0"
+    },
+    {
+      "id": "scriptorium",
+      "repository": "https://github.com/fnadalrod/tintero-theme-scriptorium",
+      "hash": "28c35fcd6779cb4b5293c0c3a18e9a616f4c26b1488c9d842aa16e61688c1e67",
+      "version": "1.0.0"
+    },
+    {
+      "id": "breakpoint",
+      "repository": "https://github.com/fnadalrod/tintero-theme-breakpoint",
+      "hash": "9fce8b4cc8168d5d06e49203bb694571a68bc26947cf5348f1e5f2c3f6988647",
+      "version": "1.0.0"
     }
   ]
 }
