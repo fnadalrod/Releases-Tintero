@@ -236,7 +236,7 @@
     "description": "Checks spelling and grammar of the open chapter with LanguageTool and marks each fix in an annotation layer you apply with one click.",
     "author": "Tintero Team",
     "version": "1.0.0",
-    "type": "sidebar-panel",
+    "type": "sidebar",
     "tags": [
       "spelling",
       "grammar",
