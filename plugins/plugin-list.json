@@ -5,7 +5,7 @@
     "repository": "https://github.com/fnadalrod/Full-focus-mode---Tintero-plugin",
     "description": "Full focus. No distraction. No turning back. Begin a session and write until the timer stops.",
     "author": "Tintero Team",
-    "version": "0.0.1",
+    "version": "0.1.0",
     "type": "app",
     "tags": [
       "statistics",
@@ -14,21 +14,22 @@
       "goals"
     ],
     "publishedAt": "2026-02-18",
-    "updatedAt": "2026-02-18",
+    "updatedAt": "2026-12-26",
     "license": "MIT",
     "scopes": [
       "project.read.files",
       "project.read.fileContent",
       "project.write.fileContent",
+      "project.write.files",
       "storage",
+      "app.settings.read",
       "ui.notification",
       "ui.window",
       "ui.sidebar",
       "convert.format",
-      "fs.write",
-      "project.write.files",
-      "fs.platform"
+      "editor.read"
     ],
+    "sha256": "473e63060a84bdfed8c673dc53d3f6cf2c2e9267ca16f9115d378b37af7e23e8",
     "featured": true
   },
   {
