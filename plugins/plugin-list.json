@@ -228,5 +228,61 @@
       "app.settings.read",
       "net.fetch"
     ]
+  },
+  {
+    "id": "com.tintero.languagetool",
+    "name": "LanguageTool",
+    "repository": "https://github.com/fnadalrod/LanguageTool---Tintero-plugin",
+    "description": "Checks spelling and grammar of the open chapter with LanguageTool and marks each fix in an annotation layer you apply with one click.",
+    "author": "Tintero Team",
+    "version": "1.0.0",
+    "type": "sidebar-panel",
+    "tags": [
+      "spelling",
+      "grammar",
+      "writing",
+      "language"
+    ],
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "license": "MIT",
+    "minTinteroVersion": "0.10.10",
+    "sha256": "ee3277ab2ca2498dffc82160192f38461e00a81e7bf15fb0fcfd196402ae101f",
+    "scopes": [
+      "ui.sidebar",
+      "editor.read",
+      "project.read.fileContent",
+      "project.read.docContent",
+      "annotations.write",
+      "net.fetch",
+      "storage",
+      "app.settings.read"
+    ]
+  },
+  {
+    "id": "com.tintero.zotero",
+    "name": "Zotero",
+    "repository": "https://github.com/fnadalrod/Zotero---Tintero-plugin",
+    "description": "Search your Zotero library from the Sources panel and import references with their authors, year and publication data.",
+    "author": "Tintero Team",
+    "version": "1.0.0",
+    "type": "tool",
+    "tags": [
+      "references",
+      "citations",
+      "bibliography",
+      "research"
+    ],
+    "publishedAt": "2026-12-25",
+    "updatedAt": "2026-12-25",
+    "license": "MIT",
+    "minTinteroVersion": "0.10.10",
+    "sha256": "caa70fbd93a0e7a8abc9e14111596a3b372ddd888dd4c27306c18433b786b624",
+    "scopes": [
+      "project.write.sources",
+      "net.fetch",
+      "ui.notification",
+      "app.settings.read"
+    ]
   }
 ]
